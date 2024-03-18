@@ -1,2 +1,2 @@
-## Academic Details
-## Research Details
+Academic Details
+Research Details
